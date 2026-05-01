@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Simple Todo List app with Node.js and Express for managing tasks in a lightweight frontend." />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <h1>Todo List</h1>
+      <p id="task-count" class="task-count">Loading...</p>
+    </header>
+
+    <section class="todo-input-panel">
+      <input id="todo-input" type="text" placeholder="Add a new task..." aria-label="Add a new task" />
+      <button id="add-button" type="button">Add</button>
+    </section>
+
+    <section class="todo-list-panel">
+      <ul id="todo-list" class="todo-list"></ul>
+      <p id="empty-state" class="empty-state">No tasks yet. Add a todo above.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

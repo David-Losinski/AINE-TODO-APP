@@ -1,0 +1,26 @@
+
+> todo-app-mvp@0.1.0 test:e2e
+> npx playwright test
+
+
+Running 3 tests using 1 worker
+
+  ✓  1 tests/e2e/todo.spec.js:4:1 › user can add, complete, and delete todos (478ms)
+  ✓  2 tests/e2e/todo.spec.js:38:1 › page and todo controls are accessible (242ms)
+No accessibility violations detected!
+  ✓  3 tests/e2e/todo.spec.js:65:1 › axe scan passes WCAG AA compliance (308ms)
+
+  3 passed (2.3s)
+
+> todo-app-mvp@0.1.0 test
+> jest
+
+PASS api tests/api.edge.test.js
+PASS api tests/api.test.js
+PASS frontend tests/frontend.utils.test.js
+
+Test Suites: 3 passed, 3 total
+Tests:       18 passed, 18 total
+Snapshots:   0 total
+Time:        0.614 s, estimated 1 s
+Ran all test suites in 2 projects.
