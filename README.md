@@ -8,7 +8,7 @@ A lightweight web-based todo application with a minimal Node.js backend, REST AP
 - `data/todos.json` — backend persistence store for todos
 - `tests/api.test.js` — backend API unit/integration tests
 - `tests/e2e/todo.spec.js` — Playwright end-to-end test for the user todo workflow
-- `docs/` — product documentation, PRD, and implementation specs
+- `docs/` — product documentation, PRD, architecture, and implementation specs (see `docs/prd.md` and `docs/architecture.md`)
 
 ## Setup
 
